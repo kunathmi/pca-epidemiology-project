@@ -223,6 +223,7 @@ __marimo__/
 .DS_Store
 Icon?
 ._*
+**/.DS_Store
 
 # data
 data/
