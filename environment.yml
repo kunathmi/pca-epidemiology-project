@@ -9,7 +9,7 @@ dependencies:
   - scipy
   - pandas
   - matplotlib
-  - seaborn
+  - seaborn>=0.13
   - scikit-learn
   - statsmodels
   - jupyterlab
