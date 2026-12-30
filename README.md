@@ -116,7 +116,7 @@ Model hyperparameters will be selected using cross-validation to avoid relying o
 pca-lasso-epidemiology/
 │
 ├── data/
-│   ├── raw/
+│   ├── places_county_data_2025.csv
 │   └── processed/
 │       ├── places_primary.csv
 │       └── places_secondary.csv
@@ -150,6 +150,14 @@ Launch Jupyter Notebook:
 ```
 jupyter notebook
 ```
+
+### Accessing and Preparing the Data
+Follow this [link](https://data.cdc.gov/500-Cities-Places/PLACES-County-Data-GIS-Friendly-Format-2025-releas/i46a-9kgh/about_data) to export the dataset and download the csv. Save the file as `places_county_data_2025.csv`.  
+
+Create a new folder in this directory titled `data/` and move `places_county_data_2025.csv` into that folder.
+
+Now, you are prepared to run the notebooks in numerical order to reproduce the results.
+
 ## Limitations
 
 - County-level estimates do not represent individual-level health outcomes.
